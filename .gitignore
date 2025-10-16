@@ -1,0 +1,6 @@
+.claude
+.github
+.kiro
+.venv
+__pycache__
+.DS_Store
